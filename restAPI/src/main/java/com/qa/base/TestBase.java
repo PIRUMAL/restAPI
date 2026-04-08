@@ -7,32 +7,23 @@ import java.util.Properties;
 
 public class TestBase {
 
-public TestBase()
+	public TestBase()
 
-
-
-
-
-
-
-{
-	
-	Properties prop;
-	try{
-		
-		
-		prop=new Properties();
-		FileInputStream ip=new FileInputStream(System.getProperty("user.dir")+"E:\\software\\restAPI\\src\\main\\java\\com\\qa\\config\\config.properties");
-		prop.load(ip);
-	}
-	catch(FileNotFoundException e) {
-		e.printStackTrace();
-		
-	}
-	catch(IOException e)
 	{
-		e.printStackTrace();
+
+		Properties prop;
+		try {
+
+			prop = new Properties();
+			FileInputStream ip = new FileInputStream(
+					System.getProperty("E:\\software\\restAPI\\src\\main\\java\\com\\qa\\config\\config.properties"));
+			prop.load(ip);
+		} catch (FileNotFoundException e) {
+			e.printStackTrace();
+
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
 	}
-}
 
 }

@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-04-07T19:08:50 IST" name="Default suite" finished-at="2026-04-07T19:08:50 IST" duration-ms="158">
+  <suite started-at="2026-04-08T16:51:00 IST" name="Default suite" finished-at="2026-04-08T16:51:01 IST" duration-ms="407">
     <groups>
     </groups>
-    <test started-at="2026-04-07T19:08:50 IST" name="Default test" finished-at="2026-04-07T19:08:50 IST" duration-ms="158">
+    <test started-at="2026-04-08T16:51:00 IST" name="Default test" finished-at="2026-04-08T16:51:01 IST" duration-ms="407">
       <class name="com.qa.tests.GetAPITest">
-        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.GetAPITest@6ef888f6]" started-at="2026-04-07T19:08:50 IST" name="setUp" finished-at="2026-04-07T19:08:50 IST" duration-ms="32" status="FAIL">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.qa.tests.GetAPITest@6ef888f6]" started-at="2026-04-08T16:51:01 IST" name="setUp" finished-at="2026-04-08T16:51:01 IST" duration-ms="47" status="FAIL">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "java.util.Properties.getProperty(String)" because "this.prop" is null]]>
@@ -51,7 +51,7 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="getAPITest()[pri:0, instance:com.qa.tests.GetAPITest@6ef888f6]" started-at="2026-04-07T19:08:50 IST" name="getAPITest" finished-at="2026-04-07T19:08:50 IST" duration-ms="1" status="SKIP">
+        <test-method signature="getAPITest()[pri:0, instance:com.qa.tests.GetAPITest@6ef888f6]" started-at="2026-04-08T16:51:01 IST" name="getAPITest" finished-at="2026-04-08T16:51:01 IST" duration-ms="0" status="SKIP">
           <exception class="java.lang.NullPointerException">
             <message>
               <![CDATA[Cannot invoke "java.util.Properties.getProperty(String)" because "this.prop" is null]]>
